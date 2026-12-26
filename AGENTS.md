@@ -43,7 +43,8 @@ Trace the real flow end-to-end first. Do not ignore standards or edge cases.
 - **Commands:** `bun install`, `bun test`, `bun check`, `bun fmt`, `bun lint`, `bun format`, `bun run build`, `bun run verify`.
 - **Reserved CLI:** `bun build` invokes Bun's bundler, not the package script — always use `bun run build`.
 - **Formatting:** `bun fmt` formats TS, JS, JSON, YAML, Markdown, and HTML via `bunfig.toml`.
-- **Central config:** `bunfig.toml`, `config/tsconfig.base.json`, `config/eslint.config.ts`, `config/markdownlint.jsonc`, `scripts/ignore.ts`.
+- **Central config:** `bunfig.toml`, `config/tsconfig.base.json`, `config/eslint.config.ts`, `config/markdownlint.json`, `scripts/ignore.ts`.
+- **Quality gates:** `bun lint` runs ESLint, Markdownlint, code rules, type check, VS Code settings, knowledge-link integrity, fixture integrity, and format check. Push also verifies tarball contents via `bun run check:package`.
 - **No Node shims:** Avoid `cross-env`, `rimraf`, `npm-run-all`, Babel, Rollup, Vitest, Prettier, and commitlint.
 
 ---
