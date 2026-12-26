@@ -46,6 +46,7 @@ Trace the real flow end-to-end first. Do not ignore standards or edge cases.
 - **Central config:** `bunfig.toml`, `config/tsconfig.base.json`, `config/eslint.config.ts`, `config/markdownlint.json`, `scripts/ignore.ts`.
 - **Quality gates:** `bun lint` runs ESLint, Markdownlint, code rules, type check, VS Code settings, knowledge-link integrity, fixture integrity, and format check. Push also verifies tarball contents via `bun run check:package`.
 - **No Node shims:** Avoid `cross-env`, `rimraf`, `npm-run-all`, Babel, Rollup, Vitest, Prettier, and commitlint.
+- **TypeScript pin:** Stay on TypeScript 6.0.x until `typescript-eslint` supports TS 7; TS 7 also drops the compiler scanner API used by `scripts/checkCodeRules.ts`.
 
 ---
 
